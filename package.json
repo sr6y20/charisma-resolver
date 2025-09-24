@@ -1,0 +1,24 @@
+{
+  "name": "charisma-ui-resolver",
+  "version": "0.0.6",
+  "private": false,
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "peerDependencies": {
+    "charisma-ui": "^0.0.4"
+  },
+  "scripts": {
+    "build": "vite build",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "unplugin-vue-components": "^29.1.0",
+    "vite": "^7.1.6",
+    "vite-plugin-dts": "^3.5.0",
+    "typescript": "^5.2.0"
+  }
+}
